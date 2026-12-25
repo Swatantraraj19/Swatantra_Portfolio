@@ -77,7 +77,7 @@ const About = () => {
             <div className="space-y-1 font-mono">
               <p><span className="text-purple-400">const</span> <span className="text-yellow-300">softwareEngineer</span> = &#123;</p>
               <p className="pl-3 sm:pl-4"><span className="text-brand-primary">name</span>: <span className="text-emerald-400">"Swatantra Raj Kumar Singh"</span>,</p>
-              <p className="pl-3 sm:pl-4"><span className="text-brand-primary">experience</span>: <span className="text-amber-400">"1.8+ Years"</span>,</p>
+              <p className="pl-3 sm:pl-4"><span className="text-brand-primary">experience</span>: <span className="text-amber-400">"1.9+ Years"</span>,</p>
               <p className="pl-3 sm:pl-4"><span className="text-brand-primary">status</span>: <span className="text-emerald-400">"Building Scalable &amp; High-Impact Products"</span>,</p>
               <p className="pl-3 sm:pl-4"><span className="text-brand-primary">mindset</span>: [<span className="text-emerald-400">"Clean Code"</span>, <span className="text-emerald-400">"Modern Architecture"</span>, <span className="text-emerald-400">"User-Focused"</span>]</p>
               <p>&#125;;</p>
